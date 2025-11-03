@@ -1,0 +1,7 @@
+Flight number: 4
+departure: AA
+destination: BB
+Astronauts name in flight:
+Full name: CC CC
+Full name: DD DD
+flight date: 2 2 2022

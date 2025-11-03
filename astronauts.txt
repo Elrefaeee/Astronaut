@@ -1,0 +1,6 @@
+Astro ID: 22
+Astro name: AAD
+Date of birth: 3 3 2003
+Years of Exp: 4
+Flight name: PLUTO
+Flight name: EARTH
